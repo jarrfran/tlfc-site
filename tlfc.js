@@ -1,3 +1,4 @@
+/*tlfc-forms-loader*/(function(){function go(){if(window.__tlfcFormsLoaded)return;if(!document.querySelector('[data-tlfc="resources"],.tlrs-list,.tlrs-item'))return;window.__tlfcFormsLoaded=1;var s=document.createElement("script");s.src="https://jarrfran.github.io/tlfc-site/tlfc-forms.js?v="+Math.floor(Date.now()/12e4);document.head.appendChild(s)}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go();window.addEventListener("load",go);setTimeout(go,2500)})();
 /* TLFC: Drive logo thumbnails keep their transparent background without being cropped.
    Drive's resized thumbnails of some PNG logos come back with a black background. Square logos get the "-pp"
    (transparent, square) version; other shapes load the original file. Photos (width over 600) are left alone. */
